@@ -1,0 +1,7 @@
+# Build context for the backend image (typeahead/ root)
+**/node_modules
+**/dist
+**/.env
+**/*.log
+.git
+frontend
